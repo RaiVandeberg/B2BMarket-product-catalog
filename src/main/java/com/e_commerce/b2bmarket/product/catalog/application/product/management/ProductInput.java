@@ -1,4 +1,4 @@
-package com.e_commerce.b2bmarket.product.catalog.presentation;
+package com.e_commerce.b2bmarket.product.catalog.application.product.management;
 
 import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.NotNull;

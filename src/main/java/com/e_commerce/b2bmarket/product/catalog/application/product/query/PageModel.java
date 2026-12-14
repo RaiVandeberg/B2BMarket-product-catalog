@@ -1,4 +1,4 @@
-package com.e_commerce.b2bmarket.product.catalog.presentation;
+package com.e_commerce.b2bmarket.product.catalog.application.product.query;
 
 import lombok.AllArgsConstructor;
 import lombok.Builder;
