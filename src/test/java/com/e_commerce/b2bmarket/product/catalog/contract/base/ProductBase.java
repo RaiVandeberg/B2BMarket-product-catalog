@@ -3,7 +3,7 @@ package com.e_commerce.b2bmarket.product.catalog.contract.base;
 import com.e_commerce.b2bmarket.product.catalog.application.ResourceNotFoundException;
 import com.e_commerce.b2bmarket.product.catalog.application.product.management.ProductInput;
 import com.e_commerce.b2bmarket.product.catalog.application.product.management.ProductManagementApplicationService;
-import com.e_commerce.b2bmarket.product.catalog.application.product.query.PageModel;
+import com.e_commerce.b2bmarket.product.catalog.application.PageModel;
 import com.e_commerce.b2bmarket.product.catalog.application.product.query.ProductDetailOutput;
 import com.e_commerce.b2bmarket.product.catalog.application.product.query.ProductDetailOutputTestDataBuilder;
 import com.e_commerce.b2bmarket.product.catalog.application.product.query.ProductQueryService;
